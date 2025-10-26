@@ -1,0 +1,13 @@
+name: dart_tester
+version: 0.0.1
+
+environment:
+  sdk: '^3.4.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_map: ^7.0.2
+  geocoding: ^3.0.0
+  geolocator: ^11.1.0
+  latlong2: ^0.9.1
